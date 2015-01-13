@@ -1,3 +1,8 @@
+##### Documentation
+* [Core Modification](https://github.com/AlmuraDev/Almura/wiki/Core-Modification)
+* [ID to Name](https://github.com/AlmuraDev/Almura/wiki/ID-to-Name)
+* [Render Types](https://github.com/AlmuraDev/Almura/wiki/Render-Types)
+
 ##### Templates
 * [Block](https://github.com/AlmuraDev/Almura/wiki/Block-(Template))
 * [Container](https://github.com/AlmuraDev/Almura/wiki/Container-(Template))
