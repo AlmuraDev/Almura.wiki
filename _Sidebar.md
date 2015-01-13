@@ -1,5 +1,5 @@
 ##### Documentation
-* [Cauldron Manifiest](https://github.com/AlmuraDev/Almura/wiki/Cauldron-Manifest)
+* [Cauldron Manifiest Update](https://github.com/AlmuraDev/Almura/wiki/Cauldron-Manifest-Update)
 * [Core Modification](https://github.com/AlmuraDev/Almura/wiki/Core-Modification)
 * [ID to Name](https://github.com/AlmuraDev/Almura/wiki/ID-to-Name)
 * [Render Types](https://github.com/AlmuraDev/Almura/wiki/Render-Types)
