@@ -1,1 +1,1 @@
-Welcome to the Almura wiki!
+Welcome to the Almura wiki! Please keep your hands and feet inside the ride at all times and have fun!
