@@ -13,7 +13,10 @@
         saturation-change: 1
         health-change: 1
         wolf-favorite: false
-        always-edible: true    
+        always-edible: true
+    fuel:
+        enabled: true
+        max-burn-time: 100 
     recipes:
         0:
             type: shaped
@@ -28,3 +31,7 @@
             ingredients:
                 - air stone air
                 - air sand air
+        2:
+            type: smelt
+            input: sand
+            experience: 10
