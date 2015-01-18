@@ -6,6 +6,9 @@
     coordinates:
         - 0 0 16 16
         - 16 16 32 32
+    fuel:
+        enabled: true
+        max-burn-time: 100
     creative-tab-name: item
     show-in-creative-tab: true
     recipes:
@@ -23,7 +26,6 @@
                 - air stone air
                 - air sand air
         2:
-            type: furance
-            amount: 1
-            ingredients:            
-                - ITEM_NAME
+            type: smelt
+            input: sand
+            experience: 10
