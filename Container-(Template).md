@@ -13,6 +13,9 @@
     render:
         normal-cube: false
         opaque: false
+    fuel:
+        enabled: true
+        max-burn-time: 100
     creative-tab-name: blocks
     show-in-creative-tab: true
     hardness: 0.5
@@ -87,10 +90,9 @@
                 - air stone air
                 - air sand air
         2:
-            type: furance
-            amount: 1
-            ingredients:
-                - ITEM_NAME
+            type: smelt
+            input: sand
+            experience: 10
     container:
         inventory-size: 9
         title: "Storage"
