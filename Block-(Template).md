@@ -10,6 +10,9 @@
         - 384 0 128 128
         - 512 0 128 128
         - 128 640 128 128
+    fuel:
+        enabled: true
+        max-burn-time: 100
     render:
         normal-cube: false
         opaque: false
@@ -87,7 +90,6 @@
                 - air stone air
                 - air sand air
         2:
-            type: furance
-            amount: 1
-            ingredients:            
-                - ITEM_NAME
+            type: smelt
+            input: sand
+            experience: 10
