@@ -78,7 +78,7 @@
         0:
             type: shaped
             amount: 1
-            damage: 3
+            data: 3
             ingredients:
                 - air air air
                 - air stone air
@@ -86,10 +86,13 @@
          1:
             type: shapeless
             amount: 1
+            data: 0
             ingredients:            
                 - air stone air
                 - air sand air
         2:
             type: smelt
+            amount: 2
+            data: 0
             input: sand
             experience: 10
