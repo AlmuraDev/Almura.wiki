@@ -77,21 +77,24 @@
     recipes:
         0:
             type: shaped
-            amount: 1
-            damage: 3
+            amount: 2
+            data: 0
             ingredients:
                 - air air air
                 - air stone air
                 - air sand air
          1:
             type: shapeless
-            amount: 1
+            amount: 2
+            data: 0
             ingredients:
                 - air stone air
                 - air sand air
         2:
             type: smelt
             input: sand
+            amount: 2
+            data: 0
             experience: 10
     container:
         inventory-size: 9
