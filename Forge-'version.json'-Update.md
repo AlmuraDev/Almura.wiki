@@ -7,6 +7,12 @@ Every time we update Forge in Almura, we must update the 'Almura - Forge Core' p
           "clientreq": true
         },
         {
+          "name": "com.flowpowered:flow-cerealization:0.1.0-SNAPSHOT",
+          "url": "http://assets.inspirenxe.org/maven/",
+          "serverreq": true,
+          "clientreq": true
+        },
+        {
           "name": "ninja.leaping.configurate:configurate-core:0.2-SNAPSHOT",
           "url": "http://assets.inspirenxe.org/maven/",
           "serverreq": true,
