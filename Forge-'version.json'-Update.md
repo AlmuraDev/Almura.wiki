@@ -31,7 +31,7 @@ Every time we update Forge in Almura, we must update the 'Almura - Forge Core' p
           "clientreq": true
         },
         {
-          "name": "org.spongepowered:mixin:0.1.1-SNAPSHOT",
+          "name": "org.spongepowered:mixin:0.1-SNAPSHOT",
           "url": "http://assets.inspirenxe.org/maven/",
           "serverreq": true,
           "clientreq": true
