@@ -1,3 +1,3 @@
 All Rights Reserved.  
   
-Any and all information provided on this repository is consider private and not to be shared. Sharing without expressed permission may result in termination of access to this project and its content.
+Any and all information provided on this repository is owned by AlmuraDev and is not to be used or distributed elsewhere without written permission.
