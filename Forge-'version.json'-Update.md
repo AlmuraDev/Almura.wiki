@@ -5,23 +5,6 @@ Every time we update Forge in Almura, we must update the 'Almura - Forge Core' p
           "url": "http://repo1.maven.org/maven2/",
           "serverreq": true,
           "clientreq": true
-        },        {
-          "name": "ninja.leaping.configurate:configurate-core:1.1",
-          "url": "https://oss.sonatype.org/content/repositories/public/",
-          "serverreq": true,
-          "clientreq": true
-        },
-        {
-          "name": "ninja.leaping.configurate:configurate-yaml:1.1",
-          "url": "https://oss.sonatype.org/content/repositories/public/",
-          "serverreq": true,
-          "clientreq": true
-        },
-        {
-          "name": "com.flowpowered:flow-cerealization:0.1.0-SNAPSHOT",
-          "url": "http://assets.inspirenxe.org/maven/",
-          "serverreq": true,
-          "clientreq": true
         },
         {
           "name": "net.minecraftforge.srg2source:Srg2Source:3.2-SNAPSHOT",
