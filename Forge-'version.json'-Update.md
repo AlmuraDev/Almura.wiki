@@ -13,13 +13,13 @@ Every time we update Forge in Almura, we must update the 'Almura - Forge Core' p
           "clientreq": true
         },
         {
-          "name": "ninja.leaping.configurate:configurate-core:0.2-SNAPSHOT",
+          "name": "ninja.leaping.configurate:configurate-core:1.1.2-SNAPSHOT",
           "url": "http://assets.inspirenxe.org/maven/",
           "serverreq": true,
           "clientreq": true
         },
         {
-          "name": "ninja.leaping.configurate:configurate-yaml:0.2-SNAPSHOT",
+          "name": "ninja.leaping.configurate:configurate-yaml:1.1.2-SNAPSHOT",
           "url": "http://assets.inspirenxe.org/maven/",
           "serverreq": true,
           "clientreq": true
