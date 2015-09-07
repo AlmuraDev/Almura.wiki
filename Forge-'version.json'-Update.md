@@ -18,7 +18,7 @@ On top of this, you will need to replace the entire launchwrapper block with the
 
 ```json
     {
-      "name": "net.minecraft:launchwrapper-almura:1.2"
+      "name": "net.minecraft:launchwrapper-almura:1.2",
       "url": "http://assets.inspirenxe.org/maven/",
       "serverreq": true
     },
