@@ -6,12 +6,6 @@ Every time we update Forge in Almura, we must update the 'Almura - Forge Core' p
       "serverreq": true,
       "clientreq": true
     },
-    {
-      "name": "org.spongepowered:mixin:0.1-SNAPSHOT",
-      "url": "http://assets.inspirenxe.org/maven/",
-      "serverreq": true,
-      "clientreq": true
-    },
 ```
 
 On top of this, you will need to replace the entire launchwrapper block with the following.
