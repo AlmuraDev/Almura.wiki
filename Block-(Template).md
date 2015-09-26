@@ -1,100 +1,100 @@
 ```yaml
-    date: 12-12-2014
-    type: block
-    title: Block
-    texture: block.png
-    shape: block.shape
-    coords:
-        - 0 0 128 128
-        - 128 0 128 128
-        - 256 0 128 128
-        - 384 0 128 128
-        - 512 0 128 128
-        - 128 640 128 128
-    fuel:
-        enabled: true
-        max-burn-time: 100
-    render:
-        normal-cube: false
-        opaque: false
-    creative-tab-name: blocks
-    show-in-creative-tab: true
-    hardness: 0.5
-    resistance: 1
-    rotate:
-        enabled: true
-        default-rotate: true
-        default-mirror: true
-        direction:
-            north:
-                enabled: true
-                angle: 100
-                x: backwards
-                y: 0
-                z: forwards
-            south:
-                enabled: true
-                angle: 45
-                x: backwards
-                y: backwards
-                z: backwards
-    light:
-        emission: 1
-        opacity: 200
-    collision:
-         enabled: false
-         sources:
-             player:
-                 enabled: true
-                 health-change: 1
-             skeleton:
-                 enabled: true
-                 health-change: 1
-    break:
-        enabled: true
-        tools:
-            none:
-                experience: 5-10
-                exhaustion-change: 5-10
-                drops:
-                    almura\food\corn:
-                        amount: 1-2
-                        data: 2
-                        bonus:
-                            enabled: false
-                            amount: 1-5
-                            chance: 10-15
-            almura\tools\diamond_sickle:
-                experience: 5-10
-                exhaustion-change: 5-10
-                drops:
-                    almura\food\corn:
-                        amount: 3-4
-                        data: 2
-                        bonus:
-                            enabled: true
-                            amount: 4-5
-                            chance: 45-75
-    recipes:
-        0:
-            type: shaped
-            amount: 1
-            data: 3
-            ingredients:
-                - air air air
-                - air stone air
-                - air sand air
-         1:
-            type: shapeless
-            amount: 1
-            data: 0
-            ingredients:            
-                - air stone air
-                - air sand air
-        2:
-            type: smelt
-            amount: 2
-            data: 0
-            input: sand
-            experience: 10
+date: 12-12-2014
+type: block
+title: Block
+texture: block.png
+shape: block.shape
+coords:
+    - 0 0 128 128
+    - 128 0 128 128
+    - 256 0 128 128
+    - 384 0 128 128
+    - 512 0 128 128
+    - 128 640 128 128
+fuel:
+    enabled: true
+    max-burn-time: 100
+render:
+    normal-cube: false
+    opaque: false
+creative-tab-name: blocks
+show-in-creative-tab: true
+hardness: 0.5
+resistance: 1
+rotate:
+    enabled: true
+    default-rotate: true
+    default-mirror: true
+    direction:
+        north:
+            enabled: true
+            angle: 100
+            x: backwards
+            y: 0
+            z: forwards
+        south:
+            enabled: true
+            angle: 45
+            x: backwards
+            y: backwards
+            z: backwards
+light:
+    emission: 1
+    opacity: 200
+collision:
+     enabled: false
+     sources:
+         player:
+             enabled: true
+             health-change: 1
+         skeleton:
+             enabled: true
+             health-change: 1
+break:
+    enabled: true
+    tools:
+        none:
+            experience: 5-10
+            exhaustion-change: 5-10
+            drops:
+                almura\food\corn:
+                    amount: 1-2
+                    data: 2
+                    bonus:
+                        enabled: false
+                        amount: 1-5
+                        chance: 10-15
+        almura\tools\diamond_sickle:
+            experience: 5-10
+            exhaustion-change: 5-10
+            drops:
+                almura\food\corn:
+                    amount: 3-4
+                    data: 2
+                    bonus:
+                        enabled: true
+                        amount: 4-5
+                        chance: 45-75
+recipes:
+    0:
+        type: shaped
+        amount: 1
+        data: 3
+        ingredients:
+            - air air air
+            - air stone air
+            - air sand air
+     1:
+        type: shapeless
+        amount: 1
+        data: 0
+        ingredients:            
+            - air stone air
+            - air sand air
+    2:
+        type: smelt
+        amount: 2
+        data: 0
+        input: sand
+        experience: 10
 ```
