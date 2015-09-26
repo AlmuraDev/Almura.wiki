@@ -1,3 +1,4 @@
+```yaml
     date: 12-12-2014
     type: crop
     title: Crop
@@ -187,3 +188,4 @@
                                     enabled: true
                                     amount: 4-5
                                     chance: 45-75
+```
