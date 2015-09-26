@@ -1,3 +1,4 @@
+```yaml
     date: 12-13-2014
     type: item
     title: Item
@@ -33,3 +34,4 @@
             data: 0
             input: sand
             experience: 10
+```
