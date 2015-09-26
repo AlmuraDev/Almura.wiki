@@ -1,3 +1,4 @@
+```yaml
     date: 12-13-2014
     type: food
     title: Food
@@ -39,3 +40,4 @@
             amount: 2
             data: 0
             experience: 10
+```
