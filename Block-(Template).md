@@ -1,3 +1,4 @@
+```yaml
     date: 12-12-2014
     type: block
     title: Block
@@ -96,3 +97,4 @@
             data: 0
             input: sand
             experience: 10
+```
