@@ -1,6 +1,4 @@
 ```yaml
-
-
 date: 09-25-15
 title: Morbus Leaves
 type: leaves
