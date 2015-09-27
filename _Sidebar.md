@@ -10,4 +10,5 @@
 * [Crop](https://github.com/AlmuraDev/Almura/wiki/Crop-(Template))
 * [Food](https://github.com/AlmuraDev/Almura/wiki/Food-(Template))
 * [Item](https://github.com/AlmuraDev/Almura/wiki/Item-(Template))
+* [Leaves](https://github.com/AlmuraDev/Almura/wiki/Leaves-(Template))
 * [Sapling](https://github.com/AlmuraDev/Almura/wiki/Sapling-(Template))
