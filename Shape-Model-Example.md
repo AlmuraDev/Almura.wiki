@@ -1,4 +1,4 @@
-`bounds:
+``bounds:
     use-vanilla-collision: false
     collision-box: "0 0 0 1 1 1"
     use-vanilla-wireframe: false
@@ -163,4 +163,4 @@ shapes:
       0.1875 1 0.375
       0.375 1 0.1875
       0.3125 0.8125 0.0625
-    texture: 4`
+    texture: 4``
