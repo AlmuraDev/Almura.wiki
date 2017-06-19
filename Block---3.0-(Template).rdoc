@@ -12,7 +12,7 @@
                 1.0,
                 1.0
             ],
-            "type" : "custom" # vanilla, custom, or none. box can be omitted if none or vanilla.
+            "type" : "custom" // vanilla, custom, or none. box can be omitted if none or vanilla.
         },
         "wireframe" : {
             "box" : [
@@ -23,7 +23,7 @@
                 1.0,
                 1.0
             ],
-            "type" : "custom" # vanilla or custom. box can be omitted if vanilla.
+            "type" : "custom" // vanilla or custom. box can be omitted if vanilla.
         }
     },
     "general" : {
